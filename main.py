@@ -9,8 +9,9 @@ the repository.
 The line names exactly three ingredients (scallops, butter, lemon)
 and the one small trick that makes it taste like fine dining: brown
 the butter, sear the scallops hard till golden, and squeeze lemon
-over at the end. Caramelised edges, sweet centres — a restaurant
-plate from a pan, three things and patience.
+over at the very end, off the heat, so its brightness survives.
+Caramelised edges, sweet centres — a restaurant plate from a pan,
+three things and patience.
 """
 
 import os
